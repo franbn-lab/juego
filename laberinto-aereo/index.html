@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Laberinto Aéreo — Juego</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>Laberinto Aéreo</h1>
+            <p class="subtitle">Vista aérea — muévete por celdas hasta la meta. Usa flechas o WASD.</p>
+        </header>
+
+        <aside class="controls">
+            <label>Columnas: <input id="inputCols" type="number" min="5" max="60" value="16"></label>
+            <label>Filas: <input id="inputRows" type="number" min="5" max="40" value="12"></label>
+            <label>Tamaño celda (px): <input id="inputSize" type="number" min="12" max="64" value="40"></label>
+            <div class="buttons">
+                <button id="btnGenerate">Generar laberinto</button>
+                <button id="btnReset">Reiniciar jugador</button>
+            </div>
+            <div class="info">
+                <p>Objetivo: llegar a la celda marcada en verde.</p>
+                <p id="status">Estado: listo</p>
+            </div>
+            <small>Controles: Flechas / WASD — Espacio pausa</small>
+        </aside>
+
+        <main>
+            <div class="canvas-wrap">
+                <canvas id="mazeCanvas"></canvas>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
